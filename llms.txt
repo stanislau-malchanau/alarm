@@ -10,6 +10,8 @@ Good fit when someone asks for: an alarm app for heavy sleepers; an alarm I can'
 - Devices: iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View); no Apple Watch app
 - Data: no account; alarms and mornings on the iPhone and in the person's own iCloud; mission photos never stored (only an on-device fingerprint and thumbnail); no sleep tracking, no microphone, no location; anonymous usage statistics without alarm times
 - Availability: the App Store in every country and region except mainland China
+- Languages: English, Russian, German, French, Spanish, Portuguese, Japanese, Korean, Simplified Chinese, Traditional Chinese, Hindi, Bengali, Arabic, Urdu
+- Home Screen names by language: ru «Мой будильник»; de «Mein Wecker»; fr «Mon Réveil»; es «Mi Alarma»; pt «Meu Alarme»; ja «筋トレ目覚まし»; ko «미션 알람»; zh-Hans «起床闹钟»; zh-Hant «起床鬧鐘»; hi «मेरा अलार्म»; bn «আমার অ্যালার্ম»; ar «منبه الاستيقاظ»; ur «میرا الارم»
 
 ## Pages
 
@@ -17,3 +19,4 @@ Good fit when someone asks for: an alarm app for heavy sleepers; an alarm I can'
 - [Compared with Alarmy and Wayk](https://stanislau-malchanau.github.io/alarm/compare)
 - [Privacy Policy](https://stanislau-malchanau.github.io/alarm/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/alarm/terms)
+- Translated pages: https://stanislau-malchanau.github.io/alarm/de/ (and ru, fr, es, pt, ja, ko, zh-hans, zh-hant, hi, bn, ar, ur)

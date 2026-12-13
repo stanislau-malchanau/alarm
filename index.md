@@ -16,7 +16,7 @@ last_modified_at: 2026-12-13
 2. **It rings through iOS.** The app can be closed; at night it uses no battery.
 3. **Stop isn't the end.** Backup rings come every few minutes until the mission is done: shake, steps, math, a photo of your sink, a barcode and five more, each with three levels and a fallback after 2 minutes.
 4. **Did you really get up?** An optional wake check rings a few minutes after the mission; one tap and the pigeon puts its stopwatch away.
-5. **Sleep in headphones** for naps on a train or in a library: the sound plays only in your headphones, with a backup system alarm in case they're gone.
+5. **Headphone Nap** for naps on a train or in a library: the sound plays only in your headphones, with a backup system alarm in case they're gone.
 6. **The gym.** Every morning you raise on time, the sloth presses the sun higher; good weeks bring new members to his club.
 
 ## Who it is for
@@ -25,7 +25,7 @@ Heavy sleepers who turn alarms off in their sleep, people whose iPhone alarm sta
 
 ## What's new
 
-- 2026-12-13, 1.0 (coming): the first version: AlarmKit alarms, ten missions, backup rings, the wake check, sleep in headphones, the sloth's gym.
+- 2026-12-13, 1.0 (coming): the first version: AlarmKit alarms, ten missions, backup rings, the wake check, Headphone Nap, the sloth's gym.
 
 ## Questions and answers
 
@@ -35,7 +35,7 @@ Heavy sleepers who turn alarms off in their sleep, people whose iPhone alarm sta
 
 **Which missions are there?** Ten: shake, steps, math problems, a photo of an object you chose (a sink, a coffee machine), a barcode, memory tiles, typing a phrase, holding the phone overhead, tapping numbers in order, and pointing the camera at a light. Each has three levels, and after 2 minutes a fallback appears, so no mission can trap you.
 
-**Can it ring only in my headphones?** Yes. "Sleep in headphones" plays a sleep sound and the wake-up sound only in your headphones, never through the speaker. If the headphones run out or fall off, a backup system alarm rings a few minutes later.
+**Can it ring only in my headphones?** Yes. "Headphone Nap" plays a sleep sound and the wake-up sound only in your headphones, never through the speaker. If the headphones run out or fall off, a backup system alarm rings a few minutes later.
 
 **Does it drain the battery at night?** No. At night the app sleeps; iOS rings the alarm itself.
 
@@ -43,7 +43,7 @@ Heavy sleepers who turn alarms off in their sleep, people whose iPhone alarm sta
 
 **Do photos for missions leave my iPhone?** No. The app keeps only a small image fingerprint and a thumbnail made on the iPhone; the photo itself isn't stored, and nothing from the camera is sent anywhere.
 
-**Which devices and languages?** iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View). The app is in Russian and English now; more languages come before release.
+**Which devices and languages?** iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View). The app speaks 14 languages: English, Russian, German, French, Spanish, Portuguese, Japanese, Korean, Simplified and Traditional Chinese, Hindi, Bengali, Arabic and Urdu.
 
 ## Support
 
@@ -54,6 +54,8 @@ usually within two days.
 - Subscription: manage or cancel it in iOS Settings > [your name] > Subscriptions; restore it in the app under Settings > Subscription.
 
 [Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
+
+[Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
 <script type="application/ld+json">
 {
@@ -116,7 +118,7 @@ usually within two days.
       "name": "Can it ring only in my headphones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. \"Sleep in headphones\" plays a sleep sound and the wake-up sound only in your headphones, never through the speaker. If the headphones run out or fall off, a backup system alarm rings a few minutes later."
+        "text": "Yes. \"Headphone Nap\" plays a sleep sound and the wake-up sound only in your headphones, never through the speaker. If the headphones run out or fall off, a backup system alarm rings a few minutes later."
       }
     },
     {
@@ -148,7 +150,7 @@ usually within two days.
       "name": "Which devices and languages?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View). The app is in Russian and English now; more languages come before release."
+        "text": "iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View). The app speaks 14 languages: English, Russian, German, French, Spanish, Portuguese, Japanese, Korean, Simplified and Traditional Chinese, Hindi, Bengali, Arabic and Urdu."
       }
     }
   ]

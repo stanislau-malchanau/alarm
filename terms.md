@@ -22,7 +22,7 @@ that you own or control, as allowed by the App Store Terms of Service.
 
 - The App is free to download. Its first-launch story, with a real test ring and a try of the
   mission you picked, is free. Setting and editing alarms, missions, backup rings, the wake check,
-  sleep in headphones and the sloth's gym need an auto-renewable subscription. There is no free
+  Headphone Nap and the sloth's gym need an auto-renewable subscription. There is no free
   trial, and there are no other purchases, no ads and no in-app currency.
 - Plans: every month or every week. The price, the period and what is charged are shown before you
   confirm, in your currency; prices may vary by country. While your Apple Account is eligible, the
@@ -48,7 +48,7 @@ that you own or control, as allowed by the App Store Terms of Service.
 The App rings through Apple's AlarmKit, so alarms ring even when the App is closed, on silent and in
 Focus. iOS cannot deliver an alarm when the iPhone is switched off or its battery is empty, when the
 App's alarm permission is turned off in iOS Settings, or when the App is hidden or locked with Face
-ID. In "Sleep in headphones" the wake-up sound plays only in headphones; if they are gone, a backup
+ID. In "Headphone Nap" the wake-up sound plays only in headphones; if they are gone, a backup
 AlarmKit alarm rings a few minutes later. For anything where being late is dangerous or costly (a
 flight, medicine, an exam), keep a second alarm. To the extent permitted by law, we are not liable
 for a missed alarm.

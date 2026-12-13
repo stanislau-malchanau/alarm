@@ -45,9 +45,9 @@ mission keeps the code's text. During a mission, camera frames are compared on y
 discarded at once. Nothing from the camera is ever sent to us, to analytics, to iCloud or to anyone
 else. The App does not read your photo library.
 
-## 5. Sleep in headphones
+## 5. Headphone Nap
 
-In "Sleep in headphones" the App plays a sleep sound and the wake-up sound in your headphones while
+In "Headphone Nap" the App plays a sleep sound and the wake-up sound in your headphones while
 it runs in the background, and it watches only whether headphones are connected, so that it never
 rings through the speaker. An AlarmKit backup alarm stands a few minutes later in case the
 headphones are gone. The App does not record sound and does not use the microphone.
