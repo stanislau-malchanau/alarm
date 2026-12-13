@@ -33,7 +33,7 @@ En «Siesta con auriculares», la App reproduce un sonido para dormir y el sonid
 
 ## 6. iCloud
 
-Si ha iniciado sesión en iCloud, la App puede sincronizar sus alarmas, mañanas y ajustes mediante CloudKit de Apple, en la base de datos privada de su propia cuenta de iCloud, para que estén en sus otros dispositivos y en un teléfono nuevo. Las referencias de misión (sección 4) nunca se sincronizan. No podemos ver ni leer sus datos de iCloud. Cuando algo cambia, el servicio de notificaciones push de Apple puede activar la App para que recoja el cambio; esa notificación no lleva ninguno de sus datos.
+Si ha iniciado sesión en iCloud, la App puede sincronizar sus alarmas, mañanas, siestas con auriculares y ajustes mediante CloudKit de Apple, en la base de datos privada de su propia cuenta de iCloud, para que estén en sus otros dispositivos y en un teléfono nuevo. Cada registro lleva un identificador aleatorio del iPhone en el que se creó (la App lo crea y lo guarda solo en ese iPhone), para que una alarma suene solo en el iPhone donde se puso y una mañana cuente una sola vez. Las referencias de misión (sección 4) nunca se sincronizan. No podemos ver ni leer sus datos de iCloud. Cuando algo cambia, el servicio de notificaciones push de Apple puede activar la App para que recoja el cambio; esa notificación no lleva ninguno de sus datos.
 
 ## 7. Notificaciones, widgets y Actividades en Vivo
 

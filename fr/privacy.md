@@ -33,7 +33,7 @@ En « Sieste au casque », l’App joue un son pour dormir et le son du rév
 
 ## 6. iCloud
 
-Si vous êtes connecté à iCloud, l’App peut synchroniser vos alarmes, vos matins et vos réglages via CloudKit d’Apple, dans la base de données privée de votre propre compte iCloud, afin qu’ils soient sur vos autres appareils et sur un nouveau téléphone. Les références de mission (section 4) ne sont jamais synchronisées. Nous ne pouvons ni voir ni lire vos données iCloud. Lorsqu’un élément change, le service de notifications push d’Apple peut réveiller l’App pour qu’elle récupère la modification ; cette notification ne contient aucune de vos données.
+Si vous êtes connecté à iCloud, l’App peut synchroniser vos alarmes, vos matins, vos siestes au casque et vos réglages via CloudKit d’Apple, dans la base de données privée de votre propre compte iCloud, afin qu’ils soient sur vos autres appareils et sur un nouveau téléphone. Chaque enregistrement porte un identifiant aléatoire de l’iPhone sur lequel il a été créé (l’App le crée elle-même et le garde uniquement sur cet iPhone), afin qu’une alarme ne sonne que sur l’iPhone où elle a été activée et qu’un matin ne compte qu’une fois. Les références de mission (section 4) ne sont jamais synchronisées. Nous ne pouvons ni voir ni lire vos données iCloud. Lorsqu’un élément change, le service de notifications push d’Apple peut réveiller l’App pour qu’elle récupère la modification ; cette notification ne contient aucune de vos données.
 
 ## 7. Notifications, widgets et activités en direct
 

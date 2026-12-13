@@ -33,7 +33,7 @@ Bei „Schlaf mit Kopfhörern“ spielt die App einen Einschlafklang und den Wec
 
 ## 6. iCloud
 
-Wenn Sie bei iCloud angemeldet sind, kann die App Ihre Wecker, Morgen und Einstellungen über CloudKit von Apple in der privaten Datenbank Ihres eigenen iCloud-Accounts synchronisieren, damit sie auf Ihren anderen Geräten und auf einem neuen iPhone da sind. Missionsvorlagen (Abschnitt 4) werden nie synchronisiert. Wir können Ihre iCloud-Daten weder sehen noch lesen. Wenn sich etwas ändert, kann der Push-Dienst von Apple die App wecken, damit sie die Änderung abruft; diese Mitteilung enthält keine Ihrer Daten.
+Wenn Sie bei iCloud angemeldet sind, kann die App Ihre Wecker, Morgen, Schlaf mit Kopfhörern und Einstellungen über CloudKit von Apple in der privaten Datenbank Ihres eigenen iCloud-Accounts synchronisieren, damit sie auf Ihren anderen Geräten und auf einem neuen iPhone da sind. Jeder Eintrag trägt eine zufällige Kennung des iPhone, auf dem er entstand (die App erzeugt sie selbst und bewahrt sie nur auf diesem iPhone auf), damit ein Wecker nur auf dem iPhone klingelt, auf dem er gestellt wurde, und ein Morgen nur einmal zählt. Missionsvorlagen (Abschnitt 4) werden nie synchronisiert. Wir können Ihre iCloud-Daten weder sehen noch lesen. Wenn sich etwas ändert, kann der Push-Dienst von Apple die App wecken, damit sie die Änderung abruft; diese Mitteilung enthält keine Ihrer Daten.
 
 ## 7. Mitteilungen, Widgets und Live-Aktivitäten
 

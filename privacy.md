@@ -54,9 +54,11 @@ headphones are gone. The App does not record sound and does not use the micropho
 
 ## 6. iCloud
 
-If you are signed in to iCloud, the App may sync your alarms, mornings and settings through Apple's
-CloudKit, in the private database of your own iCloud account, so that they are there on your other
-devices and a new phone. Mission references (section 4) are never synced. We cannot see or read
+If you are signed in to iCloud, the App may sync your alarms, mornings, headphone naps and settings
+through Apple's CloudKit, in the private database of your own iCloud account, so that they are there
+on your other devices and a new phone. Each record carries a random identifier of the iPhone it was
+made on (the App creates it and keeps it only on that iPhone), so that an alarm rings only on the iPhone where it
+was set and a morning is counted once. Mission references (section 4) are never synced. We cannot see or read
 your iCloud data. When something changes, Apple's push service may wake the App so that it fetches
 the change; that notification carries none of your data.
 

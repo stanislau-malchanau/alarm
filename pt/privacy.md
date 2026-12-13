@@ -33,7 +33,7 @@ Na "Soneca com fones", o App toca um som para dormir e o som de despertar nos se
 
 ## 6. iCloud
 
-Se você tiver iniciado sessão no iCloud, o App pode sincronizar seus alarmes, manhãs e ajustes pelo CloudKit da Apple, no banco de dados privado da sua própria conta do iCloud, para que estejam nos seus outros dispositivos e num celular novo. As referências de missão (seção 4) nunca são sincronizadas. Não podemos ver nem ler os seus dados do iCloud. Quando algo muda, o serviço de notificações push da Apple pode acordar o App para buscar a mudança; essa notificação não leva nenhum dado seu.
+Se você tiver iniciado sessão no iCloud, o App pode sincronizar seus alarmes, manhãs, sonecas com fones e ajustes pelo CloudKit da Apple, no banco de dados privado da sua própria conta do iCloud, para que estejam nos seus outros dispositivos e num celular novo. Cada registro leva um identificador aleatório do iPhone em que foi criado (o App o cria e o guarda só naquele iPhone), para que um alarme toque só no iPhone onde foi criado e uma manhã conte uma vez só. As referências de missão (seção 4) nunca são sincronizadas. Não podemos ver nem ler os seus dados do iCloud. Quando algo muda, o serviço de notificações push da Apple pode acordar o App para buscar a mudança; essa notificação não leva nenhum dado seu.
 
 ## 7. Notificações, widgets e Atividades ao Vivo
 
