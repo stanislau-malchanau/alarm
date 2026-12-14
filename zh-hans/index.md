@@ -1,15 +1,15 @@
 ---
-title: "Alarm Clock: Wake Up Game（起床闹钟）"
+title: "闹钟：起床任务（起床闹钟）"
 description: "基于 Apple AlarmKit 的 iPhone 任务闹钟：静音模式下、App 关闭时照样响，完成任务前有备用闹钟，没有广告，还有只在耳机里响的模式。"
 lang: zh-Hans
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# Alarm Clock: Wake Up Game
+# 闹钟：起床任务
 
 *本文为译文。如与[英文版](../)不一致，以英文版为准。*
 
-**Alarm Clock: Wake Up Game（主屏幕上叫“起床闹钟”）是一款带任务的 iPhone 闹钟，基于 Apple 自家的 AlarmKit：App 关闭时、静音模式下、专注模式中都会响；按下“停止”也别想睡回笼觉，因为在你完成一个小任务之前（摇一摇、走路、算术、拍下洗手池、扫条形码等共 10 种），每隔几分钟就会响起备用闹钟。没有广告，夜里不耗电，还有只在耳机里响的模式，适合在火车上或图书馆里小睡。每个按时起床的早晨，一只睡眼惺忪的肌肉树懒都会在它的像素健身房里把太阳再举高一点。免费下载；闹钟通过订阅开启。**
+**闹钟：起床任务（主屏幕上叫“起床闹钟”）是一款带任务的 iPhone 闹钟，基于 Apple 自家的 AlarmKit：App 关闭时、静音模式下、专注模式中都会响；按下“停止”也别想睡回笼觉，因为在你完成一个小任务之前（摇一摇、走路、算术、拍下洗手池、扫条形码等共 10 种），每隔几分钟就会响起备用闹钟。没有广告，夜里不耗电，还有只在耳机里响的模式，适合在火车上或图书馆里小睡。每个按时起床的早晨，一只睡眼惺忪的肌肉树懒都会在它的像素健身房里把太阳再举高一点。免费下载；闹钟通过订阅开启。**
 
 [在 App Store 下载起床闹钟](https://apps.apple.com/app/id6844780948)
 
@@ -61,8 +61,9 @@ last_modified_at: 2026-12-13
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Alarm Clock: Wake Up Game",
+  "name": "闹钟：起床任务",
   "alternateName": [
+    "Alarm Clock: Wake Up Game",
     "起床闹钟",
     "Alarm Clock"
   ],

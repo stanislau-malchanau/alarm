@@ -1,15 +1,15 @@
 ---
-title: "Alarm Clock: Wake Up Game (Mi Alarma)"
+title: "Alarma Despertador: Misiones (Mi Alarma)"
 description: "Un despertador para iPhone con misiones sobre AlarmKit de Apple: suena en silencio y con la app cerrada, alarmas de refuerzo hasta la misión, sin anuncios, un modo solo para auriculares."
 lang: es
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# Alarm Clock: Wake Up Game
+# Alarma Despertador: Misiones
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../), prevalece la versión en inglés.*
 
-**Alarm Clock: Wake Up Game («Mi Alarma» en tu pantalla de inicio) es un despertador para iPhone con misiones, hecho sobre AlarmKit, el servicio de alarmas del propio Apple: suena aunque la app esté cerrada, en modo silencio y en modo Concentración, y no te deja volver a dormirte después de «Detener», porque cada pocos minutos llega una alarma de refuerzo hasta que haces una misión corta (agitar, caminar, una cuenta, una foto de tu lavabo, un código de barras y cinco más). Sin anuncios, sin gastar batería por la noche y con un modo solo para auriculares, para una siesta en el tren o en la biblioteca. Cada mañana que te levantas a tiempo, un perezoso musculoso y medio dormido empuja el sol un poco más arriba en su gimnasio de píxeles. Descarga gratis; las alarmas se abren con una suscripción.**
+**Alarma Despertador: Misiones («Mi Alarma» en tu pantalla de inicio) es un despertador para iPhone con misiones, hecho sobre AlarmKit, el servicio de alarmas del propio Apple: suena aunque la app esté cerrada, en modo silencio y en modo Concentración, y no te deja volver a dormirte después de «Detener», porque cada pocos minutos llega una alarma de refuerzo hasta que haces una misión corta (agitar, caminar, una cuenta, una foto de tu lavabo, un código de barras y cinco más). Sin anuncios, sin gastar batería por la noche y con un modo solo para auriculares, para una siesta en el tren o en la biblioteca. Cada mañana que te levantas a tiempo, un perezoso musculoso y medio dormido empuja el sol un poco más arriba en su gimnasio de píxeles. Descarga gratis; las alarmas se abren con una suscripción.**
 
 [Descargar Mi Alarma en el App Store](https://apps.apple.com/app/id6844780948)
 
@@ -61,8 +61,10 @@ Para quienes tienen el sueño pesado y apagan la alarma dormidos, para quienes v
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Alarm Clock: Wake Up Game",
+  "name": "Alarma Despertador: Misiones",
   "alternateName": [
+    "Alarm Clock: Wake Up Game",
+    "Alarmas Para Despertar: Misión",
     "Mi Alarma",
     "Alarm Clock"
   ],

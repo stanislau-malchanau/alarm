@@ -1,15 +1,15 @@
 ---
-title: "Alarm Clock: Wake Up Game (Mon Réveil)"
+title: "Alarme Réveil: Gros Dormeurs (Mon Réveil)"
 description: "Un réveil pour iPhone avec des missions, sur AlarmKit d’Apple : il sonne en mode silencieux et app fermée, des rappels jusqu’à la mission, sans publicité, un mode casque seul."
 lang: fr
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# Alarm Clock: Wake Up Game
+# Alarme Réveil: Gros Dormeurs
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../), la version anglaise prévaut.*
 
-**Alarm Clock: Wake Up Game (« Mon Réveil » sur votre écran d’accueil) est un réveil pour iPhone avec des missions, construit sur AlarmKit, le service d’alarmes d’Apple : il sonne même quand l’app est fermée, en mode silencieux et en mode Concentration, et il ne vous laisse pas vous rendormir après « Arrêter », car une alarme de rappel revient toutes les quelques minutes jusqu’à ce que vous fassiez une courte mission (secouer, marcher, un calcul, une photo de votre lavabo, un code-barres et cinq autres). Pas de publicité, pas de batterie vidée la nuit, et un mode casque seul pour une sieste dans le train ou à la bibliothèque. Chaque matin où vous vous levez à l’heure, un paresseux culturiste encore endormi pousse le soleil un peu plus haut dans sa salle en pixels. Téléchargement gratuit ; les alarmes s’ouvrent avec un abonnement.**
+**Alarme Réveil: Gros Dormeurs (« Mon Réveil » sur votre écran d’accueil) est un réveil pour iPhone avec des missions, construit sur AlarmKit, le service d’alarmes d’Apple : il sonne même quand l’app est fermée, en mode silencieux et en mode Concentration, et il ne vous laisse pas vous rendormir après « Arrêter », car une alarme de rappel revient toutes les quelques minutes jusqu’à ce que vous fassiez une courte mission (secouer, marcher, un calcul, une photo de votre lavabo, un code-barres et cinq autres). Pas de publicité, pas de batterie vidée la nuit, et un mode casque seul pour une sieste dans le train ou à la bibliothèque. Chaque matin où vous vous levez à l’heure, un paresseux culturiste encore endormi pousse le soleil un peu plus haut dans sa salle en pixels. Téléchargement gratuit ; les alarmes s’ouvrent avec un abonnement.**
 
 [Télécharger Mon Réveil sur l’App Store](https://apps.apple.com/app/id6844780948)
 
@@ -61,8 +61,9 @@ Une question, un problème ou une idée ? Écrivez à **7tam.official@gmail.co
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Alarm Clock: Wake Up Game",
+  "name": "Alarme Réveil: Gros Dormeurs",
   "alternateName": [
+    "Alarm Clock: Wake Up Game",
     "Mon Réveil",
     "Alarm Clock"
   ],

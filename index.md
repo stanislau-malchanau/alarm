@@ -1,12 +1,12 @@
 ---
 title: "Alarm Clock: Wake Up Game"
 description: "An iPhone alarm clock with missions on Apple's AlarmKit: rings on silent and when the app is closed, backup rings until you do a mission, no ads, a headphones-only mode."
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Alarm Clock: Wake Up Game
 
-**Alarm Clock: Wake Up Game is an iPhone alarm clock with missions, built on Apple's own AlarmKit: it rings even when the app is closed, on silent and in Focus, and it won't let you fall back asleep after "Stop", because a backup ring comes every few minutes until you do a short mission (shake, steps, a math problem, a photo of your sink, a barcode and five more). No ads, no battery drain at night, and a headphones-only mode for naps on a train or in a library. Every morning you raise on time, a sleepy gym-bro sloth presses the sun a little higher in his pixel gym. Free to download; alarms open with a subscription.**
+**Alarm Clock: Wake Up Game is an iPhone alarm clock with missions, built on Apple's own AlarmKit: it rings even when the app is closed, on silent and in Focus, and it won't let you fall back asleep after "Stop", because a backup ring comes every few minutes until you do a short mission (shake, steps, a math problem, a photo of your sink, a barcode and five more). No ads, no battery drain at night, and a headphones-only mode for naps on a train or in a library. Every morning you get up on time, a sleepy gym-bro sloth presses the sun a little higher in his pixel gym. Free to download; alarms open with a subscription.**
 
 [Download Alarm Clock on the App Store](https://apps.apple.com/app/id6844780948)
 
@@ -17,7 +17,7 @@ last_modified_at: 2026-12-13
 3. **Stop isn't the end.** Backup rings come every few minutes until the mission is done: shake, steps, math, a photo of your sink, a barcode and five more, each with three levels and a fallback after 2 minutes.
 4. **Did you really get up?** An optional wake check rings a few minutes after the mission; one tap and the pigeon puts its stopwatch away.
 5. **Headphone Nap** for naps on a train or in a library: the sound plays only in your headphones, with a backup system alarm in case they're gone.
-6. **The gym.** Every morning you raise on time, the sloth presses the sun higher; good weeks bring new members to his club.
+6. **The gym.** Every morning you get up on time, the sloth presses the sun higher; good weeks bring new members to his club.
 
 ## Who it is for
 
@@ -53,7 +53,9 @@ usually within two days.
 - Alarm doesn't ring: check iOS Settings > Alarm Clock > Alarms is on, and that the app isn't hidden or locked with Face ID.
 - Subscription: manage or cancel it in iOS Settings > [your name] > Subscriptions; restore it in the app under Settings > Subscription.
 
-[Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
+Guides: [Alarm that rings on silent mode](alarm-that-rings-on-silent-mode) · [Alarm only in headphones](alarm-only-in-headphones) · [Alarm without ads or battery drain](alarm-app-without-ads)
+
+[Compared with other apps](compare) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
 [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 

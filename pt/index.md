@@ -1,15 +1,15 @@
 ---
-title: "Alarm Clock: Wake Up Game (Meu Alarme)"
+title: "Alarme Despertador: Desafio (Meu Alarme)"
 description: "Um despertador para iPhone com missões no AlarmKit da Apple: toca no silencioso e com o app fechado, alarmes extras até a missão, sem anúncios, um modo só para fones."
 lang: pt
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# Alarm Clock: Wake Up Game
+# Alarme Despertador: Desafio
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../), prevalece a versão em inglês.*
 
-**Alarm Clock: Wake Up Game («Meu Alarme» na sua tela de início) é um despertador para iPhone com missões, feito no AlarmKit, o serviço de alarmes da própria Apple: ele toca mesmo com o app fechado, no modo silencioso e no modo Foco, e não deixa você voltar a dormir depois de «Parar», porque a cada poucos minutos chega um alarme extra até você fazer uma missão curta (sacudir, andar, uma conta, uma foto da sua pia, um código de barras e mais cinco). Sem anúncios, sem gastar bateria à noite e com um modo só para fones, para uma soneca no trem ou na biblioteca. Cada manhã em que você levanta na hora, um bicho-preguiça marombeiro e sonolento empurra o sol um pouco mais para cima na sua academia de pixels. Download grátis; os alarmes abrem com uma assinatura.**
+**Alarme Despertador: Desafio («Meu Alarme» na sua tela de início) é um despertador para iPhone com missões, feito no AlarmKit, o serviço de alarmes da própria Apple: ele toca mesmo com o app fechado, no modo silencioso e no modo Foco, e não deixa você voltar a dormir depois de «Parar», porque a cada poucos minutos chega um alarme extra até você fazer uma missão curta (sacudir, andar, uma conta, uma foto da sua pia, um código de barras e mais cinco). Sem anúncios, sem gastar bateria à noite e com um modo só para fones, para uma soneca no trem ou na biblioteca. Cada manhã em que você levanta na hora, um bicho-preguiça marombeiro e sonolento empurra o sol um pouco mais para cima na sua academia de pixels. Download grátis; os alarmes abrem com uma assinatura.**
 
 [Baixar o Meu Alarme na App Store](https://apps.apple.com/app/id6844780948)
 
@@ -61,8 +61,9 @@ Dúvidas, um problema ou uma ideia? Escreva para **7tam.official@gmail.com**. Re
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Alarm Clock: Wake Up Game",
+  "name": "Alarme Despertador: Desafio",
   "alternateName": [
+    "Alarm Clock: Wake Up Game",
     "Meu Alarme",
     "Alarm Clock"
   ],

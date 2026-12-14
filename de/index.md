@@ -1,15 +1,15 @@
 ---
-title: "Alarm Clock: Wake Up Game (Mein Wecker)"
+title: "Wecker App Mit Aufgaben (Mein Wecker)"
 description: "Ein iPhone-Wecker mit Missionen auf Apples AlarmKit: klingelt im Stumm-Modus und bei geschlossener App, Ersatzwecker bis zur Mission, keine Werbung, ein Modus nur für Kopfhörer."
 lang: de
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# Alarm Clock: Wake Up Game
+# Wecker App Mit Aufgaben
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../) ab, ist die englische Fassung maßgeblich.*
 
-**Alarm Clock: Wake Up Game (auf deinem Home-Bildschirm „Mein Wecker“) ist ein iPhone-Wecker mit Missionen auf Apples eigenem AlarmKit: Er klingelt auch bei geschlossener App, im Stumm-Modus und im Fokus, und nach „Stopp“ lässt er dich nicht wieder einschlafen, denn alle paar Minuten kommt ein Ersatzwecker, bis du eine kurze Mission erledigst (Schütteln, Schritte, eine Rechenaufgabe, ein Foto deines Waschbeckens, ein Barcode und fünf weitere). Keine Werbung, kein Akkuverbrauch in der Nacht und ein Modus nur für Kopfhörer, für ein Nickerchen im Zug oder in der Bibliothek. Jeden Morgen, an dem du pünktlich aufstehst, drückt ein verschlafenes Gym-Faultier die Sonne in seinem Pixel-Gym ein Stück höher. Kostenloser Download; die Wecker öffnen sich mit einem Abo.**
+**Wecker App Mit Aufgaben (auf deinem Home-Bildschirm „Mein Wecker“) ist ein iPhone-Wecker mit Missionen auf Apples eigenem AlarmKit: Er klingelt auch bei geschlossener App, im Stumm-Modus und im Fokus, und nach „Stopp“ lässt er dich nicht wieder einschlafen, denn alle paar Minuten kommt ein Ersatzwecker, bis du eine kurze Mission erledigst (Schütteln, Schritte, eine Rechenaufgabe, ein Foto deines Waschbeckens, ein Barcode und fünf weitere). Keine Werbung, kein Akkuverbrauch in der Nacht und ein Modus nur für Kopfhörer, für ein Nickerchen im Zug oder in der Bibliothek. Jeden Morgen, an dem du pünktlich aufstehst, drückt ein verschlafenes Gym-Faultier die Sonne in seinem Pixel-Gym ein Stück höher. Kostenloser Download; die Wecker öffnen sich mit einem Abo.**
 
 [Mein Wecker im App Store laden](https://apps.apple.com/app/id6844780948)
 
@@ -61,8 +61,9 @@ Fragen, ein Problem oder eine Idee? Schreib an **7tam.official@gmail.com**. Wir 
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Alarm Clock: Wake Up Game",
+  "name": "Wecker App Mit Aufgaben",
   "alternateName": [
+    "Alarm Clock: Wake Up Game",
     "Mein Wecker",
     "Alarm Clock"
   ],
