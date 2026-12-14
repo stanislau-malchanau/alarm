@@ -7,7 +7,7 @@ lang: es
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../privacy), prevalece la versión en inglés.*
 
-Fecha de entrada en vigor: 2026-12-13
+Fecha de entrada en vigor: 2026-12-14
 
 Esta política explica cómo Alarm Clock: Wake Up Game (que aparece como «Mi Alarma» en su pantalla de inicio, la «App»), desarrollada por Stanislau Malchanau («nosotros»), trata su información. En pocas palabras: **no recopilamos, vendemos ni compartimos sus datos personales. Sus alarmas, sus mañanas y las fotos de sus misiones se quedan en su iPhone (y en su propio iCloud, si lo usa). No tenemos ningún servidor para la App. Las fotos de las misiones nunca se guardan ni se envían a ninguna parte; en su iPhone solo quedan una pequeña huella y una miniatura.**
 
@@ -53,7 +53,7 @@ Por otra parte, si decide compartir análisis con los desarrolladores de apps en
 
 ## 10. Game Center
 
-Si ha iniciado sesión en Game Center, los logros por mañanas levantadas a tiempo se comunican a Game Center de Apple con su cuenta de Game Center y se tratan según la Política de privacidad de Apple. Un logro solo dice que se alcanzó una meta; no se envía ninguna hora de despertar, y no hay tablas de clasificación. No recibimos su identidad de Game Center.
+Si ha iniciado sesión en Game Center, los logros por mañanas levantadas, buenas semanas y siestas con auriculares se comunican a Game Center de Apple con su cuenta de Game Center y se tratan según la Política de privacidad de Apple. Un logro solo dice que se alcanzó una meta; no se envía ninguna hora de despertar, y no hay tablas de clasificación. No recibimos su identidad de Game Center.
 
 ## 11. Lo que la App no hace
 

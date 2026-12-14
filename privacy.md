@@ -4,7 +4,7 @@ title: Alarm Clock Privacy Policy
 
 # Alarm Clock: Wake Up Game Privacy Policy
 
-Effective date: 2026-12-13
+Effective date: 2026-12-14
 
 This policy explains how Alarm Clock: Wake Up Game (shown as "Alarm Clock" on your Home Screen, the
 "App"), made by Stanislau Malchanau ("we", "us"), handles your information. Short version: **we do
@@ -105,7 +105,7 @@ crash reports. They do not identify you.
 
 ## 10. Game Center
 
-If you are signed in to Game Center, achievements for mornings raised on time are reported to
+If you are signed in to Game Center, achievements for mornings raised, good weeks and headphone naps are reported to
 Apple's Game Center under your Game Center account and handled under Apple's Privacy Policy. An
 achievement says only that a milestone was reached; no wake-up time is sent, and there are no
 leaderboards. We do not receive your Game Center identity.

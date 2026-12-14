@@ -7,7 +7,7 @@ lang: zh-Hant
 
 *本文為譯文。如與[英文版](../privacy)不一致，以英文版為準。*
 
-生效日期：2026-12-13
+生效日期：2026-12-14
 
 本政策說明由 Stanislau Malchanau（「我們」）開發的 Alarm Clock: Wake Up Game（在主畫面上顯示為「起床鬧鐘」，以下稱「本 App」）如何處理您的資訊。簡單來說：**我們不收集、不出售、不分享您的個人資料。您的鬧鐘、早晨紀錄和任務照片都留在您的 iPhone 上（如果您使用 iCloud，也會在您自己的 iCloud 中）。我們沒有為本 App 執行任何伺服器。任務照片從不儲存，也不會傳送到任何地方；iPhone 上只留下一個小小的特徵值和一張縮圖。**
 
@@ -53,7 +53,7 @@ lang: zh-Hant
 
 ## 10. Game Center
 
-如果您已登入 Game Center，準時起床的早晨所獲得的成就會以您的 Game Center 帳號回報給 Apple 的 Game Center，並依照 Apple 隱私權政策處理。成就只表示達到了某個里程碑；不會傳送起床時間，也沒有排行榜。我們不會取得您的 Game Center 身分。
+如果您已登入 Game Center，起床的早晨、順利的一週和耳機小睡所獲得的成就會以您的 Game Center 帳號回報給 Apple 的 Game Center，並依照 Apple 隱私權政策處理。成就只表示達到了某個里程碑；不會傳送起床時間，也沒有排行榜。我們不會取得您的 Game Center 身分。
 
 ## 11. 本 App 不做的事
 
