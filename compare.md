@@ -1,7 +1,7 @@
 ---
 title: "Alarm Clock: Wake Up Game and Alarmy, Wayk: how they differ"
 description: "Alarm Clock: Wake Up Game compared with Alarmy and Wayk on price, free trial, missions, headphones mode, devices and iOS version."
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Alarm Clock: Wake Up Game and the apps people often compare it with
@@ -21,7 +21,7 @@ changed.
 | Headphones-only mode | Yes, with a backup system alarm | Not listed on its page | Not listed on its page |
 | Sleep tracking | No | Snore and sleep tracker | No (streaks and morning insights) |
 | Devices | iPhone with iOS 26 or later, including iPhone Duo | iPhone and iPad, iOS 17 or later | iPhone and iPad, iOS 17 or later |
-| Age rating | 4+ (to be confirmed at release) | 4+ | 12+ |
+| Age rating | 9+ (12+ in Brazil, South Korea and Vietnam by their own rules) | 4+ | 12+ |
 
 ## When Alarm Clock: Wake Up Game fits
 
