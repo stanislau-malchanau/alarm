@@ -42,7 +42,7 @@ Para quienes tienen el sueño pesado y apagan la alarma dormidos, para quienes v
 
 **¿Gasta batería por la noche?** No. Por la noche la app duerme; la alarma la hace sonar iOS.
 
-**¿Tiene anuncios? ¿Cuánto cuesta?** Sin anuncios, nunca. La descarga es gratis, la alarma de prueba del primer inicio también, y las alarmas se abren con una sola suscripción: $24.99 al mes o $14.99 a la semana (precios de EE. UU., pueden variar según el país; a una cuenta de Apple que cumpla los requisitos se le puede ofrecer la primera semana por $0.99). Sin prueba gratuita, nada más que comprar, con En familia. Si la suscripción termina, las alarmas que pusiste siguen sonando como alarmas normales.
+**¿Tiene anuncios? ¿Cuánto cuesta?** Sin anuncios, nunca. La descarga es gratis, la alarma de prueba del primer inicio también, y las alarmas se abren con una sola suscripción: $24.99 al mes o $6.99 a la semana (precios de EE. UU., pueden variar según el país; a una cuenta de Apple que cumpla los requisitos se le puede ofrecer la primera semana por $0.99). Sin prueba gratuita, nada más que comprar, con En familia. Si la suscripción termina, las alarmas que pusiste siguen sonando como alarmas normales.
 
 **¿Las fotos de las misiones salen de mi iPhone?** No. La app guarda solo una pequeña huella de la imagen y una miniatura hechas en el iPhone; la foto en sí no se guarda y nada de la cámara se envía a ninguna parte.
 
@@ -139,7 +139,7 @@ Para quienes tienen el sueño pesado y apagan la alarma dormidos, para quienes v
       "name": "¿Tiene anuncios? ¿Cuánto cuesta?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sin anuncios, nunca. La descarga es gratis, la alarma de prueba del primer inicio también, y las alarmas se abren con una sola suscripción: $24.99 al mes o $14.99 a la semana (precios de EE. UU., pueden variar según el país; a una cuenta de Apple que cumpla los requisitos se le puede ofrecer la primera semana por $0.99). Sin prueba gratuita, nada más que comprar, con En familia. Si la suscripción termina, las alarmas que pusiste siguen sonando como alarmas normales."
+        "text": "Sin anuncios, nunca. La descarga es gratis, la alarma de prueba del primer inicio también, y las alarmas se abren con una sola suscripción: $24.99 al mes o $6.99 a la semana (precios de EE. UU., pueden variar según el país; a una cuenta de Apple que cumpla los requisitos se le puede ofrecer la primera semana por $0.99). Sin prueba gratuita, nada más que comprar, con En familia. Si la suscripción termina, las alarmas que pusiste siguen sonando como alarmas normales."
       }
     },
     {

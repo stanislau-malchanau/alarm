@@ -42,7 +42,7 @@ Pour les gros dormeurs qui éteignent leur réveil sans s’en rendre compte, po
 
 **Vide-t-il la batterie la nuit ?** Non. La nuit, l’app dort ; c’est iOS qui fait sonner l’alarme.
 
-**Y a-t-il de la publicité ? Combien ça coûte ?** Aucune publicité, jamais. Le téléchargement est gratuit, l’alarme d’essai du premier lancement aussi, et les alarmes s’ouvrent avec un seul abonnement : 24,99 $ par mois ou 14,99 $ par semaine (prix américains, qui peuvent varier selon le pays ; un compte Apple éligible peut se voir proposer la première semaine à 0,99 $). Pas d’essai gratuit, rien d’autre à acheter, partage familial inclus. Si l’abonnement prend fin, les alarmes que vous avez réglées continuent de sonner comme des alarmes simples.
+**Y a-t-il de la publicité ? Combien ça coûte ?** Aucune publicité, jamais. Le téléchargement est gratuit, l’alarme d’essai du premier lancement aussi, et les alarmes s’ouvrent avec un seul abonnement : 24,99 $ par mois ou 6,99 $ par semaine (prix américains, qui peuvent varier selon le pays ; un compte Apple éligible peut se voir proposer la première semaine à 0,99 $). Pas d’essai gratuit, rien d’autre à acheter, partage familial inclus. Si l’abonnement prend fin, les alarmes que vous avez réglées continuent de sonner comme des alarmes simples.
 
 **Les photos des missions quittent-elles mon iPhone ?** Non. L’app ne garde qu’une petite empreinte de l’image et une miniature, créées sur l’iPhone ; la photo elle-même n’est pas enregistrée, et rien de la caméra n’est envoyé nulle part.
 
@@ -138,7 +138,7 @@ Une question, un problème ou une idée ? Écrivez à **7tam.official@gmail.co
       "name": "Y a-t-il de la publicité ? Combien ça coûte ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aucune publicité, jamais. Le téléchargement est gratuit, l’alarme d’essai du premier lancement aussi, et les alarmes s’ouvrent avec un seul abonnement : 24,99 $ par mois ou 14,99 $ par semaine (prix américains, qui peuvent varier selon le pays ; un compte Apple éligible peut se voir proposer la première semaine à 0,99 $). Pas d’essai gratuit, rien d’autre à acheter, partage familial inclus. Si l’abonnement prend fin, les alarmes que vous avez réglées continuent de sonner comme des alarmes simples."
+        "text": "Aucune publicité, jamais. Le téléchargement est gratuit, l’alarme d’essai du premier lancement aussi, et les alarmes s’ouvrent avec un seul abonnement : 24,99 $ par mois ou 6,99 $ par semaine (prix américains, qui peuvent varier selon le pays ; un compte Apple éligible peut se voir proposer la première semaine à 0,99 $). Pas d’essai gratuit, rien d’autre à acheter, partage familial inclus. Si l’abonnement prend fin, les alarmes que vous avez réglées continuent de sonner comme des alarmes simples."
       }
     },
     {

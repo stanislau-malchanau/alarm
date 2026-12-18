@@ -9,7 +9,7 @@ last_modified_at: 2026-12-14
 **Alarm Clock: Wake Up Game has no ads at all and uses no battery at night: its alarms are AlarmKit
 alarms that iOS rings itself, so the app isn't running while you sleep. It still won't let you fall
 back asleep after Stop: backup rings come until a short mission is done. The download and the first
-test ring are free, and alarms open with one subscription: $24.99 a month or $14.99 a week in the US
+test ring are free, and alarms open with one subscription: $24.99 a month or $6.99 a week in the US
 (an eligible Apple Account may get the first week for $0.99).**
 
 ## Where ads and battery drain come from
@@ -37,7 +37,7 @@ and ring the alarm, so nothing has to run at night.
 | No ads | None, ever: no ad networks and no tracking code |
 | No battery drain at night | The app isn't running; iOS keeps the alarm and rings it, also on silent and in Focus |
 | Not switch it off asleep | Backup rings 2, 4, 6, 8, 10, 15, 20 and 30 minutes after the alarm until a mission is done: shake, steps, math, a photo, a barcode and five more, each with three levels and a fallback after 2 minutes |
-| Clear price | $24.99 a month or $14.99 a week in the US, no free trial, nothing else to buy, Family Sharing included |
+| Clear price | $24.99 a month or $6.99 a week in the US, no free trial, nothing else to buy, Family Sharing included |
 | If the subscription ends | The alarms you set keep ringing as plain alarms |
 | Data | No account; alarms and mornings on the iPhone and in your own iCloud; anonymous usage statistics without alarm times |
 

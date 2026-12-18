@@ -42,7 +42,7 @@ Para quem tem sono pesado e desliga o alarme dormindo, para quem já viu o alarm
 
 **Ele gasta bateria à noite?** Não. À noite o app dorme; quem toca o alarme é o próprio iOS.
 
-**Tem anúncios? Quanto custa?** Sem anúncios, nunca. O download é grátis, o alarme de teste da primeira abertura também, e os alarmes abrem com uma única assinatura: $24.99 por mês ou $14.99 por semana (preços dos EUA, podem variar por país; uma Conta Apple elegível pode receber a primeira semana por $0.99). Sem teste grátis, nada mais para comprar, com Compartilhamento Familiar. Se a assinatura acabar, os alarmes que você definiu continuam tocando como alarmes comuns.
+**Tem anúncios? Quanto custa?** Sem anúncios, nunca. O download é grátis, o alarme de teste da primeira abertura também, e os alarmes abrem com uma única assinatura: $24.99 por mês ou $6.99 por semana (preços dos EUA, podem variar por país; uma Conta Apple elegível pode receber a primeira semana por $0.99). Sem teste grátis, nada mais para comprar, com Compartilhamento Familiar. Se a assinatura acabar, os alarmes que você definiu continuam tocando como alarmes comuns.
 
 **As fotos das missões saem do meu iPhone?** Não. O app guarda só uma pequena impressão digital da imagem e uma miniatura, feitas no iPhone; a foto em si não é salva, e nada da câmera é enviado para lugar nenhum.
 
@@ -138,7 +138,7 @@ Dúvidas, um problema ou uma ideia? Escreva para **7tam.official@gmail.com**. Re
       "name": "Tem anúncios? Quanto custa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sem anúncios, nunca. O download é grátis, o alarme de teste da primeira abertura também, e os alarmes abrem com uma única assinatura: $24.99 por mês ou $14.99 por semana (preços dos EUA, podem variar por país; uma Conta Apple elegível pode receber a primeira semana por $0.99). Sem teste grátis, nada mais para comprar, com Compartilhamento Familiar. Se a assinatura acabar, os alarmes que você definiu continuam tocando como alarmes comuns."
+        "text": "Sem anúncios, nunca. O download é grátis, o alarme de teste da primeira abertura também, e os alarmes abrem com uma única assinatura: $24.99 por mês ou $6.99 por semana (preços dos EUA, podem variar por país; uma Conta Apple elegível pode receber a primeira semana por $0.99). Sem teste grátis, nada mais para comprar, com Compartilhamento Familiar. Se a assinatura acabar, os alarmes que você definiu continuam tocando como alarmes comuns."
       }
     },
     {

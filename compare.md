@@ -13,7 +13,7 @@ changed.
 
 | | Alarm Clock: Wake Up Game | Alarmy | Wayk |
 |---|---|---|---|
-| Price | Free download; alarms with a subscription: $24.99 a month or $14.99 a week | Free download with free features; premium by subscription | Free download; a Wayk Pro subscription is required to set alarms and use missions |
+| Price | Free download; alarms with a subscription: $24.99 a month or $6.99 a week | Free download with free features; premium by subscription | Free download; a Wayk Pro subscription is required to set alarms and use missions |
 | Free trial | None (a real test ring in the first launch instead) | 7 days | Not stated on its page |
 | How the alarm rings | Apple's AlarmKit: rings when the app is closed, on silent and in Focus | Not stated on its page | Not stated on its page |
 | After "Stop" | Backup rings until the mission is done, then an optional wake check | Missions and "Anti-Snooze" | The alarm stops only when the mission is done |

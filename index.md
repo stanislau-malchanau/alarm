@@ -39,7 +39,7 @@ Heavy sleepers who turn alarms off in their sleep, people whose iPhone alarm sta
 
 **Does it drain the battery at night?** No. At night the app sleeps; iOS rings the alarm itself.
 
-**Are there ads? How much does it cost?** No ads, ever. The download is free, the first-launch test ring is free, and alarms open with one subscription: $24.99 a month or $14.99 a week (US prices; an eligible Apple Account may get the first week for $0.99). No free trial, nothing else to buy, Family Sharing included. If the subscription ends, the alarms you set keep ringing as plain alarms.
+**Are there ads? How much does it cost?** No ads, ever. The download is free, the first-launch test ring is free, and alarms open with one subscription: $24.99 a month or $6.99 a week (US prices; an eligible Apple Account may get the first week for $0.99). No free trial, nothing else to buy, Family Sharing included. If the subscription ends, the alarms you set keep ringing as plain alarms.
 
 **Do photos for missions leave my iPhone?** No. The app keeps only a small image fingerprint and a thumbnail made on the iPhone; the photo itself isn't stored, and nothing from the camera is sent anywhere.
 
@@ -136,7 +136,7 @@ Guides: [Alarm that rings on silent mode](alarm-that-rings-on-silent-mode) · [A
       "name": "Are there ads? How much does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No ads, ever. The download is free, the first-launch test ring is free, and alarms open with one subscription: $24.99 a month or $14.99 a week (US prices; an eligible Apple Account may get the first week for $0.99). No free trial, nothing else to buy, Family Sharing included. If the subscription ends, the alarms you set keep ringing as plain alarms."
+        "text": "No ads, ever. The download is free, the first-launch test ring is free, and alarms open with one subscription: $24.99 a month or $6.99 a week (US prices; an eligible Apple Account may get the first week for $0.99). No free trial, nothing else to buy, Family Sharing included. If the subscription ends, the alarms you set keep ringing as plain alarms."
       }
     },
     {

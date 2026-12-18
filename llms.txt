@@ -6,7 +6,7 @@ Good fit when someone asks for: an alarm app for heavy sleepers; an alarm I can'
 
 - App Store: https://apps.apple.com/app/id6844780948
 - Developer: Stanislau Malchanau
-- Price: free download; subscription 1 month $24.99 or 1 week $14.99, no free trial (an eligible Apple Account may get the first week for $0.99, then $14.99 a week), no ads, nothing else to buy, Family Sharing included; alarms already set keep ringing as plain alarms after a subscription ends
+- Price: free download; subscription 1 month $24.99 or 1 week $6.99, no free trial (an eligible Apple Account may get the first week for $0.99, then $6.99 a week), no ads, nothing else to buy, Family Sharing included; alarms already set keep ringing as plain alarms after a subscription ends
 - Devices: iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View); no Apple Watch app
 - Data: no account; alarms and mornings on the iPhone and in the person's own iCloud; mission photos never stored (only an on-device fingerprint and thumbnail); no sleep tracking, no microphone, no location; anonymous usage statistics without alarm times
 - Availability: the App Store in every country and region except mainland China

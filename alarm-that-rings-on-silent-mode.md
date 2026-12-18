@@ -10,7 +10,7 @@ last_modified_at: 2026-12-14
 alarm service since iOS 26, the way the Clock app does: on silent, in Focus and with the app closed.
 On the first launch it rings a real test alarm 10 seconds later, so you hear it on silent before you
 trust it with a morning. The download is free; alarms open with a subscription ($24.99 a month or
-$14.99 a week in the US), and there are no ads.**
+$6.99 a week in the US), and there are no ads.**
 
 ## Why alarm apps used to stay silent
 

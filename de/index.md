@@ -42,7 +42,7 @@ Für alle mit tiefem Schlaf, die Wecker im Halbschlaf ausschalten; für alle, de
 
 **Leert er nachts den Akku?** Nein. Nachts schläft die App; den Wecker klingelt iOS selbst.
 
-**Gibt es Werbung? Was kostet es?** Keine Werbung, niemals. Der Download ist kostenlos, der Probewecker beim ersten Start auch, und die Wecker öffnen sich mit einem Abo: $24.99 pro Monat oder $14.99 pro Woche (US-Preise, sie können je nach Land abweichen; einem berechtigten Apple Account kann die erste Woche für $0.99 angeboten werden). Keine Gratis-Testphase, nichts dazuzukaufen, mit Familienfreigabe. Endet das Abo, klingeln deine gestellten Wecker als einfache Wecker weiter.
+**Gibt es Werbung? Was kostet es?** Keine Werbung, niemals. Der Download ist kostenlos, der Probewecker beim ersten Start auch, und die Wecker öffnen sich mit einem Abo: $24.99 pro Monat oder $6.99 pro Woche (US-Preise, sie können je nach Land abweichen; einem berechtigten Apple Account kann die erste Woche für $0.99 angeboten werden). Keine Gratis-Testphase, nichts dazuzukaufen, mit Familienfreigabe. Endet das Abo, klingeln deine gestellten Wecker als einfache Wecker weiter.
 
 **Verlassen Fotos für Missionen mein iPhone?** Nein. Die App behält nur einen kleinen Bild-Fingerabdruck und ein Vorschaubild, beide auf dem iPhone erstellt; das Foto selbst wird nicht gespeichert, und nichts von der Kamera wird irgendwohin gesendet.
 
@@ -138,7 +138,7 @@ Fragen, ein Problem oder eine Idee? Schreib an **7tam.official@gmail.com**. Wir 
       "name": "Gibt es Werbung? Was kostet es?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keine Werbung, niemals. Der Download ist kostenlos, der Probewecker beim ersten Start auch, und die Wecker öffnen sich mit einem Abo: $24.99 pro Monat oder $14.99 pro Woche (US-Preise, sie können je nach Land abweichen; einem berechtigten Apple Account kann die erste Woche für $0.99 angeboten werden). Keine Gratis-Testphase, nichts dazuzukaufen, mit Familienfreigabe. Endet das Abo, klingeln deine gestellten Wecker als einfache Wecker weiter."
+        "text": "Keine Werbung, niemals. Der Download ist kostenlos, der Probewecker beim ersten Start auch, und die Wecker öffnen sich mit einem Abo: $24.99 pro Monat oder $6.99 pro Woche (US-Preise, sie können je nach Land abweichen; einem berechtigten Apple Account kann die erste Woche für $0.99 angeboten werden). Keine Gratis-Testphase, nichts dazuzukaufen, mit Familienfreigabe. Endet das Abo, klingeln deine gestellten Wecker als einfache Wecker weiter."
       }
     },
     {

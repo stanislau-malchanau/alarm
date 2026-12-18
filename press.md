@@ -16,7 +16,7 @@ higher in his pixel gym. Free to download; alarms open with a subscription.**
 - App Store: https://apps.apple.com/app/id6844780948
 - Developer: Stanislau Malchanau, contact **7tam.official@gmail.com**
 - Version: 1.0, being prepared for the App Store in December 2026 · Price: free download, then $24.99
-  a month or $14.99 a week in the US, no free trial, no ads, nothing else to buy
+  a month or $6.99 a week in the US, no free trial, no ads, nothing else to buy
 - Devices: iPhone with iOS 26 or later, including iPhone Duo · Languages: English, German, French,
   Spanish, Portuguese, Russian, Japanese, Korean, Simplified and Traditional Chinese, Hindi, Bengali,
   Arabic, Urdu

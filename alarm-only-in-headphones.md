@@ -10,7 +10,7 @@ last_modified_at: 2026-12-14
 next to someone asleep: a quiet sleep sound and then the wake-up beep play only in your headphones.
 If the sound is about to move to the speaker, because the headphones fell out or ran flat, it goes
 silent at once instead. An optional safety alarm, an ordinary system alarm, rings 3 minutes after the wake
-time in case you slept through. The download is free; the app opens with a subscription ($24.99 a month or $14.99 a
+time in case you slept through. The download is free; the app opens with a subscription ($24.99 a month or $6.99 a
 week in the US), and there are no ads.**
 
 ## Why this is hard on iPhone
